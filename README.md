@@ -67,11 +67,11 @@ Copiar código
 
 | Campo | Valor |
 |-------|--------|
-| **Nombre** | Jose David |
+| **Nombre** | Ashly Michelle |
 | **Título** | Desarrollador Mobile Junior |
 | **Ubicación** | Bogotá, Colombia |
-| **Email** | leonruizjosedavid44@gmail.com |
-| **GitHub** | [github.com/Leonidas670](https://github.com/Leonidas670) |
+| **Email** | ashly3268@gmail.com |
+| **GitHub** | [github.com/ash_michi1](https://github.com/ashmichi1/mi-app-personal.git) |
 
 ---
 
@@ -97,7 +97,7 @@ Copiar código
 
 ### 1️⃣ Clonar el repositorio
 ```bash
-git clone https://github.com/Leonidas670/mi-app-personal.git
+git clone: https://github.com/ashmichi1/mi-app-personal.git
 cd mi-app-personal
 
 2️⃣ Instalar dependencias

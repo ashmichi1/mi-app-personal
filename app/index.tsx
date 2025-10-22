@@ -1,7 +1,7 @@
 import React from 'react';
-import { SafeAreaView, ScrollView, View, Text, Image, StyleSheet } from 'react-native';
-import { SkillCard } from '@/components/SkillCard';
-import { ProjectCard } from '@/components/ProjectCard';
+import { Image, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ProjectCard } from '../components/ProjectCard';
+import { SkillCard } from '../components/SkillCard';
 
 // ===================================
 // 1. Interfaces y Datos
@@ -27,16 +27,16 @@ interface Project {
 }
 
 const personalInfo = {
-  name: 'Jose David',
-  title: 'Desarrollador Mobile Junior',
-  avatar: '../assets/image.png',
-  bio: 'Soy un entusiasta de la tecnología, enfocado en el desarrollo de aplicaciones móviles con React Native. Me considero una persona proactiva, orientada a la solución de problemas y con una pasión por el diseño de interfaces de usuario limpias y funcionales. Siempre estoy buscando el próximo reto para aprender.',
+  name: 'Ashly Michelle',
+  title: 'Desarrolladora Mobile Junior',
+  avatar: require('../assets/images/image.png'), // ✅ Ruta corregida
+  bio: ' Soy Michelle García, una apasionada por la tecnología y el desarrollo de aplicaciones móviles con React Native. Me encanta crear experiencias digitales modernas, visualmente atractivas y fáciles de usar. Me considero una persona proactiva, creativa y orientada a la solución de problemas. Siempre busco aprender algo nuevo y mejorar mis habilidades en cada proyecto que realizo.móviles con React Native. Me considero una persona proactiva, orientada a la solución de problemas y con una pasión por el diseño de interfaces de usuario limpias y funcionales. Siempre estoy buscando el próximo reto para aprender.',
 };
 
 const contacts: ContactInfo[] = [
-  { icon: '📧', label: 'Email', value: 'leonruizjosedavid44@gmail.com' },
+  { icon: '📧', label: 'Email', value: 'ashly3268@gmail.com' },
   { icon: '📍', label: 'Ubicación', value: 'Bogotá, Colombia' },
-  { icon: '🔗', label: 'GitHub', value: 'github.com/Leonidas670' },
+  { icon: '🔗', label: 'GitHub', value: 'https://github.com/ashmichi1/mi-app-personal.git' },
 ];
 
 const skills: Skill[] = [
@@ -87,7 +87,7 @@ export default function App() {
 
         {/* Avatar y Nombre */}
         <View style={styles.profileContainer}>
-          <Image source={require('@/assets/images/image.png')} style={styles.avatar} />
+          <Image source={personalInfo.avatar} style={styles.avatar} /> 
           <View style={styles.textCenter}>
             <Text style={styles.name}>{personalInfo.name}</Text>
             <Text style={styles.title}>{personalInfo.title}</Text>
