@@ -1,7 +1,7 @@
 import React from 'react';
-import { Image, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { ProjectCard } from '../components/ProjectCard';
-import { SkillCard } from '../components/SkillCard';
+import { SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ProjectCard } from '@/components/ProjectCard';
+import { SkillCard } from '@/components/SkillCard';
 
 // ===================================
 // 1. Interfaces y Datos
@@ -29,7 +29,7 @@ interface Project {
 const personalInfo = {
   name: 'Ashly Michelle',
   title: 'Desarrolladora Mobile Junior',
-  avatar: require('../assets/images/image.png'), // ✅ Ruta corregida
+  avatar: '../assets/image.png',
   bio: ' Soy Michelle García, una apasionada por la tecnología y el desarrollo de aplicaciones móviles con React Native. Me encanta crear experiencias digitales modernas, visualmente atractivas y fáciles de usar. Me considero una persona proactiva, creativa y orientada a la solución de problemas. Siempre busco aprender algo nuevo y mejorar mis habilidades en cada proyecto que realizo.móviles con React Native. Me considero una persona proactiva, orientada a la solución de problemas y con una pasión por el diseño de interfaces de usuario limpias y funcionales. Siempre estoy buscando el próximo reto para aprender.',
 };
 
@@ -87,7 +87,6 @@ export default function App() {
 
         {/* Avatar y Nombre */}
         <View style={styles.profileContainer}>
-          <Image source={personalInfo.avatar} style={styles.avatar} /> 
           <View style={styles.textCenter}>
             <Text style={styles.name}>{personalInfo.name}</Text>
             <Text style={styles.title}>{personalInfo.title}</Text>
